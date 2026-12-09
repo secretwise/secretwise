@@ -7,7 +7,7 @@
 # Bio
 
 **Roman**  
-**15 y.o. Backend Developer**
+**15 y.o. Backend Developer & Grand Finalist @MTS**
 
 <br/>
 
