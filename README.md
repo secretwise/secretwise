@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/1200x/42/5e/e9/425ee9add968960dfe19dfff541d2481.jpg" width="100%" alt="banner"/>
+<img src="https://github.com/bUmmy1337/bUmmy1337/blob/main/Untitled(1).png?raw=true" width="100%" alt="banner"/>
 
 <br/><br/>
 
