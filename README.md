@@ -1,53 +1,21 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/secretwise/secretwise/main/banner.png" alt="banner" width="100%">
+</p>
 
-<img src="https://github.com/bUmmy1337/bUmmy1337/blob/main/Untitled(1).png?raw=true" width="100%" alt="banner"/>
+### about
+15-year-old reverse engineer, systems builder & ml enthusiast. building high-performance systems.
 
-<br/><br/>
+✉️ [nobodycametomyparty@gmail.com](mailto:nobodycametomyparty@gmail.com)
 
-# Bio
+---
 
-**Roman**  
-**15 y.o. Backend Developer & Grand Finalist @MTS**
+### core skills
 
-<br/>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,cs,rust,java,js,pytorch,fastapi,docker,git,sqlite,gradle,go,&theme=dark" alt="core skills" />
+</p>
 
-**OS**
-
-![Windows](https://img.shields.io/badge/Windows-323330?style=for-the-badge&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-323330?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-<br/>
-
-**Tech Stacks**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-323330?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-323330?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-323330?style=for-the-badge&logo=react&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-323330?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-323330?style=for-the-badge&logo=git&logoColor=white)
-
-<br/>
-
-**Currently Learning**
-
-![Next.js](https://img.shields.io/badge/Next.js-323330?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-323330?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-323330?style=for-the-badge&logo=docker&logoColor=white)
-
-<br/>
-
-**Tools**
-
-![VS Code](https://img.shields.io/badge/VS_Code-323330?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-323330?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-323330?style=for-the-badge&logo=postman&logoColor=white)
-
-<br/>
-
-**Languages**
-
-![English](https://img.shields.io/badge/English-B2-323330?style=for-the-badge&logo=googletranslate&logoColor=white)
-![Russian](https://img.shields.io/badge/Russian-Native-323330?style=for-the-badge&logo=googletranslate&logoColor=white)
-
-</div>
+- **languages**: Python • C++ • C# • Rust • JavaScript • TypeScript • SQL • Java • Go
+- **ml**: PyTorch
+- **backend**: FastAPI • Node.js • Express • REST APIs
+- **databases**: SQLite
